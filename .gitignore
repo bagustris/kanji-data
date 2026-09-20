@@ -1,6 +1,9 @@
 __pycache__/
 *.pyc
 
+.specstory/
+.vscode/
+
 # export_jlpt_web.py's --output-dir default ("data") when run bare (no
 # --output-dir) from this repo's own root — not a real domain directory,
 # just litter from an invocation meant for a consuming app.
