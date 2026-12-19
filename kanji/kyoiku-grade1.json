@@ -464,14 +464,16 @@
     "readings": [
       "しち",
       "なな.つ",
-      "なな"
+      "なな",
+      "なの"
     ],
     "meaning": "seven",
     "examples": [
       { "word": "七時", "reading": "しちじ", "gloss": "7 o'clock" },
       { "word": "十七", "reading": "じゅうしち", "gloss": "17" },
       { "word": "七五三", "reading": "しちごさん", "gloss": "festival for children aged 7, 5 & 3" },
-      { "word": "七回", "reading": "ななかい", "gloss": "7 times" }
+      { "word": "七回", "reading": "ななかい", "gloss": "7 times" },
+      { "word": "七日", "reading": "なのか", "gloss": "7th day of the month" }
     ]
   },
   {
@@ -623,14 +625,16 @@
     "readings": [
       "ただ.しい",
       "ただ.す",
-      "せい"
+      "せい",
+      "しょう"
     ],
     "meaning": "correct; right",
     "examples": [
       { "word": "正しい", "reading": "ただしい", "gloss": "correct [adj.]" },
       { "word": "正す", "reading": "ただす", "gloss": "straighten" },
       { "word": "正解", "reading": "せいかい", "gloss": "correct answer" },
-      { "word": "正義", "reading": "せいぎ", "gloss": "justice" }
+      { "word": "正義", "reading": "せいぎ", "gloss": "justice" },
+      { "word": "正月", "reading": "しょうがつ", "gloss": "New Year" }
     ]
   },
   {
@@ -906,14 +910,16 @@
     "kanji": "天",
     "readings": [
       "てん",
-      "あめ"
+      "あめ",
+      "あま"
     ],
     "meaning": "heaven; sky",
     "examples": [
       { "word": "天気", "reading": "てんき", "gloss": "weather, fine weather" },
       { "word": "天候", "reading": "てんこう", "gloss": "weather" },
       { "word": "天国", "reading": "てんごく", "gloss": "heaven" },
-      { "word": "天皇", "reading": "てんのう", "gloss": "emperor" }
+      { "word": "天皇", "reading": "てんのう", "gloss": "emperor" },
+      { "word": "天の川", "reading": "あまのがわ", "gloss": "Milky Way" }
     ]
   },
   {
@@ -965,14 +971,16 @@
     "readings": [
       "にち",
       "じつ",
-      "ひ"
+      "ひ",
+      "か"
     ],
     "meaning": "sun; day",
     "examples": [
       { "word": "一日", "reading": "いちにち", "gloss": "1 day" },
       { "word": "日数", "reading": "にっすう", "gloss": "a number of days" },
       { "word": "本日", "reading": "ほんじつ", "gloss": "today" },
-      { "word": "朝日", "reading": "あさひ", "gloss": "morning sun" }
+      { "word": "朝日", "reading": "あさひ", "gloss": "morning sun" },
+      { "word": "二日", "reading": "ふつか", "gloss": "2nd day of the month" }
     ]
   },
   {
@@ -1171,14 +1179,16 @@
     "readings": [
       "ろく",
       "むっ.つ",
-      "りく"
+      "りく",
+      "むい"
     ],
     "meaning": "six",
     "examples": [
       { "word": "六時", "reading": "ろくじ", "gloss": "6 o'clock" },
       { "word": "六才", "reading": "ろくさい", "gloss": "6 years old" },
       { "word": "六番目", "reading": "ろくばんめ", "gloss": "6th" },
-      { "word": "六月", "reading": "ろくがつ", "gloss": "June" }
+      { "word": "六月", "reading": "ろくがつ", "gloss": "June" },
+      { "word": "六日", "reading": "むいか", "gloss": "6th day of the month" }
     ]
   }
 ]
