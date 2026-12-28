@@ -223,7 +223,7 @@
   { "word": "昆虫", "readings": ["こんちゅう"], "meaning": "insect, bug", "examples": [{"sentence":"昆虫を観察する。","translation":"Observe insects."}] },
   { "word": "円盤", "readings": ["えんばん"], "meaning": "disk, discus, platter", "examples": [{"sentence":"円盤をなげる。","translation":"I throw the discus."}] },
   { "word": "本棚", "readings": ["ほんだな"], "meaning": "bookshelves, bookshelf, bookcase", "examples": [{"sentence":"本棚にならべる。","translation":"I arrange them on the bookshelf."}] },
-  { "word": "戸棚", "readings": ["とだな"], "meaning": "cupboard, locker, closet", "examples": [{"sentence":"この本は戸棚の上です。","translation":"This book goes on the top shelf."}] },
+  { "word": "戸棚", "readings": ["とだな"], "meaning": "cupboard, locker, closet", "examples": [{"sentence":"この本は戸棚の上です。","translation":"This book goes on top of the cupboard."}] },
   { "word": "米粒", "readings": ["こめつぶ"], "meaning": "grain of rice" },
   { "word": "便箋", "readings": ["びんせん"], "meaning": "writing paper, stationery, notepaper", "examples": [{"sentence":"便箋をください。","translation":"I need some writing paper."}] }
 ]
