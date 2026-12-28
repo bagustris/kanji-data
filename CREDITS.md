@@ -106,7 +106,7 @@ from EDRDG's `JMdict_e_examp.xml` (Tanaka Corpus, same family as
 
 ## Vocabulary checklist (`words/kyoiku-words{1-9}.json`)
 
-1,714 words were added in December 2026 after comparing the word lists with the
+1,712 words were added in December 2026 after comparing the word lists with the
 example words on ちびむすドリル's kanji posters (<https://happylilac.net/>).
 Only the choice of words was informed by the posters: readings and meanings are
 from JMdict, and example sentences are original or from the Tanaka Corpus. No

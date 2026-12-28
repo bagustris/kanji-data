@@ -497,7 +497,6 @@
   { "word": "仕組み", "readings": ["しくみ"], "meaning": "mechanism, structure", "examples": [{"sentence":"経済学は経済の仕組みを研究する学問である。","translation":"Economics is the study of economic mechanisms."}] },
   { "word": "死後", "readings": ["しご"], "meaning": "after death", "examples": [{"sentence":"彼は妻の死後、何年も生きながらえていた。","translation":"After his wife died, he lived for quite a few more years."}] },
   { "word": "始業式", "readings": ["しぎょうしき"], "meaning": "opening ceremony (of the school term)" },
-  { "word": "お祭り", "readings": ["おまつり"], "meaning": "festival, feast, carnival" },
   { "word": "取り皿", "readings": ["とりざら"], "meaning": "individual plate", "examples": [{"sentence":"みんなで分けて食べたいので、取り皿をもらえますか。","translation":"We're all going to share it. Could you bring us some extra plates?"}] },
   { "word": "指名", "readings": ["しめい"], "meaning": "naming, nominating, designating", "examples": [{"sentence":"どの美容師をご指名ですか。","translation":"Which beautician would you like?"}] },
   { "word": "歯科", "readings": ["しか"], "meaning": "dentistry", "examples": [{"sentence":"歯科にいく。","translation":"I go to the dentist."}] },

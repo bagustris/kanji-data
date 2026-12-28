@@ -9,11 +9,11 @@ grouped chronologically until a first release is cut.
 ## [Unreleased]
 
 ### Added
-- 1,714 words in `words/kyoiku-words{1-9}.json`, found by checking the word
+- 1,712 words in `words/kyoiku-words{1-9}.json`, found by checking the word
   lists against a set of elementary-school kanji posters. Each word is filed
   under the grade of its hardest kanji. Readings and meanings come from JMdict;
   example sentences come from `sentences/` (our own first, then the Tanaka
-  Corpus). 469 words have no `examples` because neither source had a match.
+  Corpus). 467 words have no `examples` because neither source had a match.
 
 ### Changed
 - `kanji/kyoiku-gradeN.json`: readings now encode their type in their script —
