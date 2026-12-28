@@ -218,5 +218,12 @@
   { "word": "紹介", "readings": ["しょうかい"], "meaning": "introduction", "examples": [{"sentence":"友だちを紹介する。","translation":"Introduce a friend."}] },
   { "word": "紺色", "readings": ["こんいろ"], "meaning": "navy blue color", "examples": [{"sentence":"紺色のせいふくをきる。","translation":"I wear a navy-blue uniform."}] },
   { "word": "継続", "readings": ["けいぞく"], "meaning": "continuation", "examples": [{"sentence":"けんきゅうを継続する。","translation":"I continue the research."}] },
-  { "word": "中継", "readings": ["ちゅうけい"], "meaning": "relay (broadcast)", "examples": [{"sentence":"これは昭和座から舞台中継です。","translation":"This is a direct broadcast from the Showa theater."}] }
+  { "word": "中継", "readings": ["ちゅうけい"], "meaning": "relay (broadcast)", "examples": [{"sentence":"これは昭和座から舞台中継です。","translation":"This is a direct broadcast from the Showa theater."}] },
+  { "word": "貝殻", "readings": ["かいがら"], "meaning": "seashell, shell", "examples": [{"sentence":"私は岸辺で美しい貝殻を見つけた。","translation":"I found a beautiful shell on the shore."}] },
+  { "word": "昆虫", "readings": ["こんちゅう"], "meaning": "insect, bug", "examples": [{"sentence":"昆虫を観察する。","translation":"Observe insects."}] },
+  { "word": "円盤", "readings": ["えんばん"], "meaning": "disk, discus, platter", "examples": [{"sentence":"円盤をなげる。","translation":"I throw the discus."}] },
+  { "word": "本棚", "readings": ["ほんだな"], "meaning": "bookshelves, bookshelf, bookcase", "examples": [{"sentence":"本棚にならべる。","translation":"I arrange them on the bookshelf."}] },
+  { "word": "戸棚", "readings": ["とだな"], "meaning": "cupboard, locker, closet", "examples": [{"sentence":"この本は戸棚の上です。","translation":"This book goes on top of the cupboard."}] },
+  { "word": "米粒", "readings": ["こめつぶ"], "meaning": "grain of rice" },
+  { "word": "便箋", "readings": ["びんせん"], "meaning": "writing paper, stationery, notepaper", "examples": [{"sentence":"便箋をください。","translation":"I need some writing paper."}] }
 ]

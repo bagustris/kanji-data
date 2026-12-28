@@ -1,6 +1,9 @@
 __pycache__/
 *.pyc
 
+.specstory/
+.vscode/
+
 # export_jlpt_web.py's --output-dir default ("data") when run bare (no
 # --output-dir) from this repo's own root — not a real domain directory,
 # just litter from an invocation meant for a consuming app.
@@ -12,3 +15,7 @@ __pycache__/
 scripts/kyoiku/.kanjiapi-cache.json
 scripts/kyoiku/.kanjiapi-words-cache.json
 /example-words-report.json
+
+# third-party reference PDFs (ちびむすドリル posters) — local use only; the
+# publisher prohibits redistributing them online, so never commit
+/raw/

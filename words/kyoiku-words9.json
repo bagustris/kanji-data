@@ -190,5 +190,18 @@
   { "word": "麺類", "readings": ["めんるい"], "meaning": "noodles", "examples": [{"sentence":"麺類がすきだ。","translation":"I like noodles."}] },
   { "word": "沈黙", "readings": ["ちんもく"], "meaning": "silence", "examples": [{"sentence":"沈黙をやぶる。","translation":"I break the silence."}] },
   { "word": "太鼓", "readings": ["たいこ"], "meaning": "drum", "examples": [{"sentence":"太鼓をたたく。","translation":"I beat the drum."}] },
-  { "word": "年齢", "readings": ["ねんれい"], "meaning": "age", "examples": [{"sentence":"年齢を聞かれる。","translation":"Be asked one's age."}] }
+  { "word": "年齢", "readings": ["ねんれい"], "meaning": "age", "examples": [{"sentence":"年齢を聞かれる。","translation":"Be asked one's age."}] },
+  { "word": "山芋", "readings": ["やまいも"], "meaning": "Japanese yam" },
+  { "word": "木陰", "readings": ["こかげ"], "meaning": "shade of a tree, bower", "examples": [{"sentence":"一人の老人が木陰で休んでいた。","translation":"An old man was at rest under the tree."}] },
+  { "word": "鈴虫", "readings": ["すずむし"], "meaning": "bell cricket" },
+  { "word": "草餅", "readings": ["くさもち"], "meaning": "rice-flour dumplings mixed with mugwort" },
+  { "word": "足跡", "readings": ["あしあと"], "meaning": "footprints", "examples": [{"sentence":"ゆきの上の足跡だ。","translation":"They are footprints in the snow."}] },
+  { "word": "魚釣り", "readings": ["さかなつり"], "meaning": "catching fish, fishing", "examples": [{"sentence":"私たちは時々魚釣りに行く。","translation":"We go fishing once in a while."}] },
+  { "word": "引っ越し", "readings": ["ひっこし"], "meaning": "moving, changing residence", "examples": [{"sentence":"引っ越しのとき手伝っていただけますか。","translation":"Could you help me when I move?"}] },
+  { "word": "暑中見舞い", "readings": ["しょちゅうみまい"], "meaning": "summer greeting card", "examples": [{"sentence":"暑中見舞いをみんなに書いた。","translation":"I wrote to everybody inquiring after their health in the hot season."}] },
+  { "word": "申し込む", "readings": ["もうしこむ"], "meaning": "apply for, make an application, book", "examples": [{"sentence":"あなたはあの勤め口に申し込むべきだ。","translation":"You should apply for that post."}] },
+  { "word": "印鑑", "readings": ["いんかん"], "meaning": "stamp, seal" },
+  { "word": "縄跳び", "readings": ["なわとび"], "meaning": "skipping rope, jump rope", "examples": [{"sentence":"うちの娘は縄跳びが大好きです。","translation":"My daughter loves jumping rope."}] },
+  { "word": "武者震い", "readings": ["むしゃぶるい"], "meaning": "trembling with excitement" },
+  { "word": "違憲", "readings": ["いけん"], "meaning": "unconstitutionality" }
 ]
