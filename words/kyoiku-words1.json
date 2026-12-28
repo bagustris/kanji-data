@@ -51,7 +51,6 @@
   { "word": "文なし", "readings": ["もんなし"], "meaning": "penniless, broke" },
   { "word": "学ぶ", "readings": ["まなぶ"], "meaning": "learn, study, take lessons in", "examples": [{"sentence":"がっこうで学ぶ。","translation":"I learn at school."}] },
   { "word": "生もの", "readings": ["なまもの"], "meaning": "raw food, perishables" },
-  { "word": "王さま", "readings": ["おうさま"], "meaning": "king" },
   { "word": "学校", "readings": ["がっこう"], "meaning": "school", "examples": [{"sentence":"学校へいく。","translation":"I go to school."}] },
   { "word": "先生", "readings": ["せんせい"], "meaning": "teacher", "examples": [{"sentence":"先生にあう。","translation":"I meet the teacher."}] },
   { "word": "天気", "readings": ["てんき"], "meaning": "weather", "examples": [{"sentence":"きょうは天気がいい。","translation":"The weather is nice today."}] },
