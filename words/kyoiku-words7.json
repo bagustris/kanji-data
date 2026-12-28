@@ -222,5 +222,9 @@
   { "word": "親戚", "readings": ["しんせき"], "meaning": "relatives", "examples": [{"sentence":"親戚が集まる。","translation":"Relatives gather together."}] },
   { "word": "戯曲", "readings": ["ぎきょく"], "meaning": "play (drama script)", "examples": [{"sentence":"彼はその戯曲にすばらしい序文を書いた。","translation":"He wrote a fine preface to the play."}] },
   { "word": "扇風機", "readings": ["せんぷうき"], "meaning": "electric fan", "examples": [{"sentence":"扇風機をつける。","translation":"I turn on the fan."}] },
-  { "word": "扇子", "readings": ["せんす"], "meaning": "folding fan", "examples": [{"sentence":"犬が腕時計と扇子を食った。","translation":"The dog ate a watch and a Japanese fan."}] }
+  { "word": "扇子", "readings": ["せんす"], "meaning": "folding fan", "examples": [{"sentence":"犬が腕時計と扇子を食った。","translation":"The dog ate a watch and a Japanese fan."}] },
+  { "word": "一匹", "readings": ["いっぴき"], "meaning": "one (small animal)", "examples": [{"sentence":"彼はネコを一匹と犬を二匹飼っている。","translation":"He has a cat and two dogs."}] },
+  { "word": "花壇", "readings": ["かだん"], "meaning": "flower bed", "examples": [{"sentence":"校庭に花壇を作る。","translation":"We make a flower bed in the schoolyard."}] },
+  { "word": "怪力", "readings": ["かいりき"], "meaning": "superhuman strength" },
+  { "word": "貧乏", "readings": ["びんぼう"], "meaning": "poverty-stricken, destitute, poor", "examples": [{"sentence":"貧乏なくらしをする。","translation":"I live in poverty."}] }
 ]
