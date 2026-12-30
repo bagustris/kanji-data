@@ -1017,9 +1017,9 @@
     "meaning": "table; excel",
     "examples": [
       { "word": "卓上", "reading": "たくじょう", "gloss": "tabletop, desktop" },
-      { "word": "卓見", "reading": "たくけん", "gloss": "penetration, excellent idea" },
       { "word": "食卓", "reading": "しょくたく", "gloss": "dining table" },
-      { "word": "電卓", "reading": "でんたく", "gloss": "calculator" }
+      { "word": "電卓", "reading": "でんたく", "gloss": "calculator" },
+      { "word": "卓見", "reading": "たっけん", "gloss": "penetration, excellent idea" }
     ]
   },
   {

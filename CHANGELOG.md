@@ -37,6 +37,18 @@ grouped chronologically until a first release is cut.
   分 records, making the file 161 entries) into a single 160-char entry; the
   set now exactly matches the official Kyōiku kanji grade-2 list (160 kanji).
   Also corrected 分's meaning ("one" → "divide; part").
+- `sentences/kyoiku-sentences2.json`: removed the unpaired 321st sentence, whose
+  reading was the kanji itself (分かつ), and moved 気分 to its slot after the 分
+  merge, so `validate-sentences.js` passes for grade 2. The validator now
+  reports extra entries instead of crashing on them.
+- `words/kyoiku-words2.json`: removed 学校, already in grade 1 (470 words).
+- `kanji/kyoiku-gradeN.json`: 卓見 is read たっけん, not たくけん; removed the
+  stray `*` in front of お兄さん, 風邪, 馬鹿な, 高輪, 田舎 and 敢えて, and 姉's
+  second お姉さん. `fetch-examples-kanjialive.js` strips that `*` too.
+- `kanji/kyoiku-grade2.json`: removed 売春 from the examples of 春.
+- `kanji/kanji_n1.csv`..`kanji_n5.csv`: eight mistyped readings (弓道 きゅうどう, 愛憎
+  あいぞう, 三日月 みかづき, 格付け かくづけ, 期日 きじつ, 灰皿 はいざら, 位置付け いちづけ,
+  賀正 がしょう).
 
 ## [0.2.0] - 2026-08-27  
 

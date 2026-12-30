@@ -70,11 +70,12 @@ function parseCSV(text) {
 
 // "一つ（ひとつ）" -> { word: "一つ", reading: "ひとつ" }. All 10,156 example
 // entries in the current CSV match this shape (fullwidth parens); a
-// non-matching row is skipped and counted rather than guessed at.
+// non-matching row is skipped and counted rather than guessed at. The CSV puts a
+// "*" before some words (*風邪（かぜ）); it isn't part of the word.
 function splitWordReading(text) {
   const m = /^(.+)（(.+)）$/.exec(text);
   if (!m) return null;
-  return { word: m[1].trim(), reading: m[2].split('/')[0].trim() };
+  return { word: m[1].trim().replace(/^\*/, ''), reading: m[2].split('/')[0].trim() };
 }
 
 // Kanji alive orders examples by its own on/kun sequence, not by the reading

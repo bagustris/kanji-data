@@ -91,7 +91,9 @@ function validateGrade(n) {
     else seen.set(e.sentence, where);
     // New block is authored in kanji-list order: entry K+i is the second
     // sentence for kanji[i], so it must contain that kanji and use a new word.
-    if (idx >= K) {
+    if (idx >= 2 * K) {
+      errors.push(`${where}: extra entry — a grade holds at most two per kanji (${2 * K})`);
+    } else if (idx >= K) {
       const k = kanji[idx - K].kanji;
       if (!e.target.includes(k)) errors.push(`${where}: new entry must contain kanji ${k}`);
       // Must be a different word OR at least a different reading of the same

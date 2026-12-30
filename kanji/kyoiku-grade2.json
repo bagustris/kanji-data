@@ -525,7 +525,7 @@
       { "word": "兄さん", "reading": "にいさん", "gloss": "older brother" },
       { "word": "父兄", "reading": "ふけい", "gloss": "guardians" },
       { "word": "兄弟", "reading": "きょうだい", "gloss": "siblings" },
-      { "word": "*お兄さん", "reading": "おにいさん", "gloss": "older brother [hon.]" }
+      { "word": "お兄さん", "reading": "おにいさん", "gloss": "older brother [hon.]" }
     ]
   },
   {
@@ -1008,8 +1008,7 @@
     "meaning": "older sister",
     "examples": [
       { "word": "お姉さん", "reading": "おねえさん", "gloss": "older sister" },
-      { "word": "姉妹", "reading": "しまい", "gloss": "sisters" },
-      { "word": "*お姉さん", "reading": "おねえさん", "gloss": "older sister [hon.]" }
+      { "word": "姉妹", "reading": "しまい", "gloss": "sisters" }
     ]
   },
   {
@@ -1177,7 +1176,6 @@
     ],
     "meaning": "spring",
     "examples": [
-      { "word": "売春", "reading": "ばいしゅん", "gloss": "prostitution" },
       { "word": "春分の日", "reading": "しゅんぶんのひ", "gloss": "vernal equinox" },
       { "word": "青春", "reading": "せいしゅん", "gloss": "springtime of life" },
       { "word": "立春", "reading": "りっしゅん", "gloss": "1st day of spring" }
@@ -2045,7 +2043,7 @@
     "examples": [
       { "word": "風呂", "reading": "ふろ", "gloss": "bath" },
       { "word": "北風", "reading": "きたかぜ", "gloss": "north wind" },
-      { "word": "*風邪", "reading": "かぜ", "gloss": "cold (illness)" },
+      { "word": "風邪", "reading": "かぜ", "gloss": "cold (illness)" },
       { "word": "風習", "reading": "ふうしゅう", "gloss": "custom" }
     ]
   },

@@ -159,6 +159,7 @@
   { "sentence": "友だちが来る。", "target": "来る", "readings": ["く.る"], "meaning": "come", "translation": "A friend comes." },
   { "sentence": "里山を歩く。", "target": "里", "readings": ["さと"], "meaning": "village", "translation": "Walk through the country hillside." },
   { "sentence": "りょう理を作る。", "target": "理", "readings": ["り"], "meaning": "cooking; dish", "translation": "Make a dish." },
+  { "sentence": "気分がいい。", "target": "気分", "readings": ["きぶん"], "meaning": "mood", "translation": "I feel good." },
   { "sentence": "つなを引っぱる。", "target": "引っぱる", "readings": ["ひ.っぱる"], "meaning": "to pull", "translation": "I pull the rope." },
   { "sentence": "とりが一羽いる。", "target": "一羽", "readings": ["いちわ"], "meaning": "one (bird)", "translation": "There is one bird." },
   { "sentence": "雨雲がひろがる。", "target": "雨雲", "readings": ["あまぐも"], "meaning": "rain cloud", "translation": "Rain clouds spread out." },
@@ -296,7 +297,6 @@
   { "sentence": "交番でたずねる。", "target": "交番", "readings": ["こうばん"], "meaning": "police box", "translation": "I ask at the police box." },
   { "sentence": "父親とあそぶ。", "target": "父親", "readings": ["ちちおや"], "meaning": "father", "translation": "I play with my father." },
   { "sentence": "台風がくる。", "target": "台風", "readings": ["たいふう"], "meaning": "typhoon", "translation": "A typhoon is coming." },
-  { "sentence": "気分がいい。", "target": "気分", "readings": ["きぶん"], "meaning": "mood", "translation": "I feel good." },
   { "sentence": "こえが聞こえる。", "target": "聞こえる", "readings": ["き.こえる"], "meaning": "to be heard", "translation": "A voice can be heard." },
   { "sentence": "白米をたべる。", "target": "白米", "readings": ["はくまい"], "meaning": "white rice", "translation": "I eat white rice." },
   { "sentence": "犬と散歩する。", "target": "散歩", "readings": ["さんぽ"], "meaning": "walk", "translation": "I take a walk with my dog." },
@@ -318,6 +318,5 @@
   { "sentence": "来年は中学生だ。", "target": "来年", "readings": ["らいねん"], "meaning": "next year", "translation": "Next year I will be a junior high student." },
   { "sentence": "山里にすむ。", "target": "山里", "readings": ["やまざと"], "meaning": "mountain village", "translation": "I live in a mountain village." },
   { "sentence": "料理をつくる。", "target": "料理", "readings": ["りょうり"], "meaning": "cooking", "translation": "I cook a meal." },
-  { "sentence": "電話をかける。", "target": "電話", "readings": ["でんわ"], "meaning": "telephone", "translation": "I make a phone call." },
-  { "sentence": "川が、町を二つに分かつ。", "target": "分かつ", "readings": ["分かつ"], "meaning": "to split", "translation": "The river splits that town into two" }
+  { "sentence": "電話をかける。", "target": "電話", "readings": ["でんわ"], "meaning": "telephone", "translation": "I make a phone call." }
 ]

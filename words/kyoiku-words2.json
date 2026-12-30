@@ -248,7 +248,6 @@
   { "word": "強風", "readings": ["きょうふう"], "meaning": "strong wind", "examples": [{"sentence":"授業で強風について学ぶ。","translation":"We learn about strong wind in class."}] },
   { "word": "弱肉強食", "readings": ["じゃくにくきょうしょく"], "meaning": "survival of the fittest", "examples": [{"sentence":"授業で弱肉強食について学ぶ。","translation":"We learn about survival of the fittest in class."}] },
   { "word": "図書室", "readings": ["としょしつ"], "meaning": "library room", "examples": [{"sentence":"図書室ではしゃべるな。","translation":"Don't talk in the reading room."}] },
-  { "word": "学校", "readings": ["がっこう"], "meaning": "school", "examples": [{"sentence":"学校へいく。","translation":"I go to school."}] },
   { "word": "七色", "readings": ["なないろ"], "meaning": "seven colours (of the rainbow), prismatic colors", "examples": [{"sentence":"光線はプリズムによって七色に分解される。","translation":"Light is resolved by a prism into seven colors."}] },
   { "word": "日時", "readings": ["にちじ"], "meaning": "date and time (of a meeting, departure, etc.)", "examples": [{"sentence":"あなたの都合のいい日時にミーティングを組み直してくださいませんか。","translation":"Could you please re-schedule the meeting at your convenience?"}] },
   { "word": "山道", "readings": ["やまみち"], "meaning": "mountain road, mountain trail", "examples": [{"sentence":"この山道を登ると美しい湖に出る。","translation":"This mountain path ascends to the beautiful lake."}] },
