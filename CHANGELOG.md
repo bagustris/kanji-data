@@ -48,7 +48,7 @@ grouped chronologically until a first release is cut.
 - `kanji/kyoiku-grade2.json`: removed 売春 from the examples of 春.
 - `kanji/kanji_n1.csv`..`kanji_n5.csv`: eight mistyped readings (弓道 きゅうどう, 愛憎
   あいぞう, 三日月 みかづき, 格付け かくづけ, 期日 きじつ, 灰皿 はいざら, 位置付け いちづけ,
-  賀正 がしょう).
+  賀正 がしょう). `compounds/jlpt-compounds-n{1,2,3,5}.json` are regenerated from them.
 
 ## [0.2.0] - 2026-08-27  
 
