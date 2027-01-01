@@ -44,11 +44,13 @@ back the `sentence`/`kana`/`translation` columns in `kanji/kanji_n{1-5}.csv`.
 Word/reading → pitch-accent-kernel-position data, from the
 [Kanjium](https://github.com/mifunetoshiro/kanjium) project by
 mifunetoshiro. Used by `scripts/add_pitch_accent.py` to annotate compound
-readings in `kanji/kanji_n{1-5}.csv` with their pitch accent. Kanjium does
-not publish a formal licence file; it's widely reused by other
-Japanese-study tooling (e.g. Yomichan/Yomitan) on an attribution basis —
-verify current terms at the source repo before any redistribution beyond
-this project's own apps.
+readings in `kanji/kanji_n{1-5}.csv` with their pitch accent.
+
+- Licence: CC BY-SA 4.0 (as above), with the parts from EDRDG files under the
+  EDRDG licence.
+- Attribution Kanjium asks for: "The pitch accent notation, verb particle data,
+  phonetics, homonyms and other additions or modifications to EDICT, KANJIDIC
+  or KRADFILE were provided by Uros O. through his free database."
 
 ## JMdict / KANJIDIC via kanjiapi.dev (`kanji/kyoiku-grade{1-9}.json`, `words/kyoiku-words{1-9}.json`)
 
