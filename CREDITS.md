@@ -17,7 +17,8 @@
 reading/radical fields (`wk_*`) layered on top of the KANJIDIC2 facts.
 "WaniKani" is a product of [Tofugu / WaniKani](https://www.wanikani.com/);
 this data is used for educational, non-commercial study purposes and this
-project is not affiliated with or endorsed by WaniKani.
+project is not affiliated with or endorsed by WaniKani. No license or
+redistribution terms are known for the `wk_*` fields, and none are granted here.
 
 Because this data is CC BY-SA, redistributing it (or derived works) must
 keep this attribution and remain under a compatible share-alike licence.
