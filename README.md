@@ -174,6 +174,15 @@ and set the repo's Pages source to "GitHub Actions". Apps that only read
 this data at *build time* to produce their own committed output (like
 jlpt, wanikanji) aren't affected.
 
+## License
+
+The MIT License in [LICENSE](LICENSE) covers the **code** in `scripts/` only.
+
+It does **not** cover the data (`kanji/`, `radicals/`, `words/`, `compounds/`,
+`sentences/`, `stroke-order/`). The data comes from the sources below and keeps
+their terms, several of which are share-alike. No license to it is granted by
+the MIT License.
+
 ## Data sources & licensing
 
 See [CREDITS.md](CREDITS.md). In short: `kanji/kanji_metadata.json` and the
